@@ -122,7 +122,7 @@ footer{text-align:center;padding:26px 16px;color:#a9c8b8;border-top:1px solid va
     <h1>لحُماة الوطن… عهدٌ لا ينكسر</h1>
     <p class="lead">خلف كل صباحٍ آمن رجلٌ لم ينم، وخلف كل درسٍ نتعلّمه ثغرٌ محروس. هم يبذلون أعمارهم ليبقى الوطن شامخًا، وأقلّ الوفاء أن يصلهم امتناننا، وأن يروا أثر تضحياتهم علمًا وخُلقًا وإتقانًا.</p>
     <div class="actions"><button class="btn" data-go="1">ابدئي رحلة الوفاء</button></div>
-    <p class="by">إعداد<br> المعلمة هاجر منصور آل بشير<br>المعلمة هاله حكمي<br>المدرسة المتوسطة والثانوية الثانية بالأحد · مديرة المدرسة: أ. عائشة كريري</p>
+    <p class="by">أعداد المعلمتين<br>  هاجر منصور آل بشير<br> هاله يحيى حكمي<br>المدرسة المتوسطة والثانوية الثانية بالأحد · مديرة المدرسة: أ. عائشة كريري</p>
   </div>
 
   <section class="block">
@@ -352,7 +352,7 @@ async function certificate(){const c=$('#cert'),x=c.getContext('2d'),W=2000,H=14
  x.fillStyle='#22362c';x.font="500 30px 'Tajawal'";shown.forEach((l,i)=>x.fillText(l,cx,1058+i*44));
  x.fillStyle='#0b5138';x.font="800 32px 'Tajawal'";x.fillText('عهدها العملي: '+act,cx,1218);
  const sign=(t,n,px)=>{x.fillStyle='#8a6a1f';x.font="700 30px 'Tajawal'";x.fillText(t,px,1282);x.fillStyle='#0c2b20';x.font="800 36px 'Tajawal'";x.fillText(n,px,1332)};
- sign('إعداد المعلمة','هاجر منصور آل بشير',1600);sign('مديرة المدرسة','عائشة كريري',420);
+ sign('إعداد المعلمتين','هاجر منصور آل بشير، هاله يحيى حكمي',1600);sign('مديرة المدرسة','عائشة كريري',420);
  x.fillStyle='#7c8d84';x.font="500 26px 'Tajawal'";x.fillText(new Date().toLocaleDateString('ar-SA-u-ca-gregory',{year:'numeric',month:'long',day:'numeric'}),1000,1332)}
 $('#to5').onclick=async()=>{go(5);await certificate();burst(120)};
 
